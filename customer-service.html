@@ -1,0 +1,505 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Service - Amazon.in Clone</title>
+  <!-- link to external css file -->
+  <style data-stitch-original-href="a46278e94822efbf===style.css">/* reset default margin and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* body styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eaeded;
+  color: #111111;
+}
+
+/* top navbar */
+.navbar {
+  background-color: #131921;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #febd69;
+  font-size: 16px;
+}
+
+.deliver-box {
+  font-size: 12px;
+  color: #cccccc;
+}
+
+.deliver-box strong {
+  display: block;
+  font-size: 14px;
+  color: #ffffff;
+}
+
+/* search bar */
+.search-bar {
+  display: flex;
+  flex: 1;
+  max-width: 600px;
+  height: 38px;
+}
+
+.search-select {
+  background-color: #e6e6e6;
+  border: none;
+  padding: 0 10px;
+  font-size: 13px;
+  border-radius: 4px 0 0 4px;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  padding: 0 10px;
+  font-size: 14px;
+}
+
+.search-btn {
+  background-color: #febd69;
+  border: none;
+  padding: 0 16px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 0 4px 4px 0;
+}
+
+/* right side navbar links */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-item {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.nav-item strong {
+  display: block;
+  font-size: 14px;
+}
+
+.nav-item:hover {
+  color: #febd69;
+}
+
+/* sub navbar */
+.sub-navbar {
+  background-color: #232f3e;
+  padding: 10px 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.sub-navbar a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.sub-navbar a:hover {
+  color: #febd69;
+}
+
+/* hero banner */
+.hero-banner {
+  background-color: #3a6b8c;
+  color: #ffffff;
+  height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero-banner h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero-banner p {
+  font-size: 18px;
+}
+
+/* product category cards (4 in a row) */
+.category-section {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.box1 {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 15px;
+  border: 1px solid #dddddd;
+}
+
+.box1 h2 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.box-img {
+  width: 100%;
+  height: 200px;
+  background-color: #d9e2ec;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #334e68;
+  font-size: 14px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.box-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.box1 a {
+  color: #007185;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.box1 a:hover {
+  color: #c7511f;
+}
+
+/* second row of 5 small product cards */
+.products-section {
+  background-color: #ffffff;
+  margin: 0 20px 20px 20px;
+  padding: 20px;
+  border: 1px solid #dddddd;
+}
+
+.products-section h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.products-row {
+  display: flex;
+  gap: 15px;
+}
+
+.product-card {
+  flex: 1;
+  border: 1px solid #eeeeee;
+  padding: 12px;
+  text-align: center;
+}
+
+.product-img {
+  width: 100%;
+  height: 140px;
+  background-color: #f0f4f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #486581;
+  font-size: 13px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.product-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.product-name {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.product-price {
+  font-size: 16px;
+  font-weight: bold;
+  color: #b12704;
+}
+
+/* back to top bar */
+.back-to-top {
+  background-color: #37475a;
+  text-align: center;
+  padding: 14px;
+}
+
+.back-to-top a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.back-to-top a:hover {
+  color: #febd69;
+}
+
+/* footer */
+.footer {
+  background-color: #232f3e;
+  color: #ffffff;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.footer-col h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col li {
+  margin-bottom: 8px;
+}
+
+.footer-col a {
+  color: #dddddd;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.footer-col a:hover {
+  color: #febd69;
+}
+
+/* bottom copyright bar */
+.footer-bottom {
+  background-color: #131921;
+  color: #cccccc;
+  text-align: center;
+  padding: 18px;
+  font-size: 12px;
+}
+</style>
+</head>
+<body id="top">
+
+  <!-- top navbar -->
+  <header class="navbar">
+    <a href="index.html" class="logo">amazon<span>.in</span></a>
+
+    <div class="deliver-box">
+      Deliver to
+      <strong>India</strong>
+    </div>
+
+    <div class="search-bar">
+      <select class="search-select">
+        <option>All</option>
+        <option>Electronics</option>
+        <option>Books</option>
+        <option>Fashion</option>
+      </select>
+      <input type="text" class="search-input" placeholder="Search Amazon.in">
+      <button type="button" class="search-btn">Search</button>
+    </div>
+
+    <div class="nav-right">
+      <a href="#" class="nav-item">
+        Language
+        <strong>EN</strong>
+      </a>
+      <a href="#" class="nav-item">
+        Hello, Sign in
+        <strong>Account &amp; Lists</strong>
+      </a>
+      <a href="#" class="nav-item">
+        Returns
+        <strong>&amp; Orders</strong>
+      </a>
+      <a href="#" class="nav-item">
+        Shopping
+        <strong>Cart (0)</strong>
+      </a>
+    </div>
+  </header>
+
+  <!-- sub navbar -->
+  <nav class="sub-navbar">
+    <a href="index.html">All</a>
+    <a href="deals.html">Today&#39;s Deals</a>
+    <a href="customer-service.html">Customer Service</a>
+    <a href="registry.html">Registry</a>
+    <a href="gift-cards.html">Gift Cards</a>
+    <a href="sell.html">Sell</a>
+  </nav>
+
+  <!-- customer service banner -->
+  <section class="hero-banner">
+    <h1>Welcome to Customer Service</h1>
+    <p>What would you like help with today? We can help with orders, returns, and account settings.</p>
+  </section>
+
+  <!-- help topic cards -->
+  <section class="category-section">
+    <div class="box1">
+      <h2>Your Orders</h2>
+      <div class="box-img">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrC3GQ8rs62LjntJQg3WuwgN270gOyPIc4lhaB0CC_XBc_cdFRCFqGBRATCmYPewDLHGH51gAHF1pnG25SKhZ_DOYdu-JEOR7EboHQVFzTuwAMjqJit2aaA2NnayKw2bfTaCJhK_e5IuNeUHptY5llAjN8fdKh_JUOZdLAhLGfJGIyGqMYaMUO0fcSg6lnsAZh7DUbL6dkvuXcDM6S2FC1BPSDXUUVGOPwEMxbmuLNJOn6x3" alt="Your Orders" data-stitch-original-src="487d693c84c7094e===../../images/cs_orders.jpg">
+      </div>
+      <a href="#">View Your Orders</a>
+    </div>
+
+    <div class="box1">
+      <h2>Returns &amp; Refunds</h2>
+      <div class="box-img">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDK___2Zxgu7YuEMuOy-4cjplDNoaSvHwdM461K22EX5a-CFs1HbS0rDfIPjqwcglmv3Z0KjIRKjzcHA_dUSAvLHKN61MqPNTXLGOsfsJkl-6z04YwMhyyn7DVwGZk8Utz-Y5v6PzSNPtJNY5bEWnyUYUwjBzmi802p34NT8RIA0O72-xWVOIHFuIKixUn_le6O6U4ETB0LO_jDN0aqkU8N8nnV0aa7eG8fQDP0JK7SEri7Z7c" alt="Returns and Refunds" data-stitch-original-src="f1603992b330e97d===../../images/cs_returns.jpg">
+      </div>
+      <a href="#">Start a Return</a>
+    </div>
+
+    <div class="box1">
+      <h2>Digital Services</h2>
+      <div class="box-img">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBGsIjEDSoal15Eo8rFzbRw5WDSpQhQ8uzQXAxL606vidnCWu4bhfHeM1Pdl9WzOVDdNRvhL96rg9jrp3Wnef2v7vp-jAUbY3v-My5g__RqQSFVw3bkFp85TdcYHMK1nQPltqolQ8hEwUilE0vV3ekEahzooIeqwrCQXzm-363I9yt0s31gLd1HWrAYcRRyFROyiN6qQbKHUDNkoLATlPM8RG0Yl_5UPfuHpKIgBGhpIJ8MhA" alt="Digital Services" data-stitch-original-src="a2112a2a0ae43dae===../../images/cs_devices.jpg">
+      </div>
+      <a href="#">Get Device Help</a>
+    </div>
+
+    <div class="box1">
+      <h2>Account Settings</h2>
+      <div class="box-img">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDdJleYuQefNUEkjvB8R7rVUPywb10OqBeeEN78sPUosJ6pa9a0dgF6y57uXqhZzSMI13OydFbWpcKurNjnUcpZ7zd31NrzA6NJq8TBn2BNG4vjndhhBtAaTDpNKuebKA0dRceIv-FXCjehtjQhtf2x7vUt-jkmumdFgAPJ1wgBmvUWjz0NwRC3WMEQbzXLjxixzn6wp2gxrTgfJUMVF1lPFVqwQ26d64X1x5Dhw8ryAVQZC4Ef" alt="Account Settings" data-stitch-original-src="d05c501551770d8b===../../images/cs_security.jpg">
+      </div>
+      <a href="#">Update Account</a>
+    </div>
+  </section>
+
+  <!-- popular help articles -->
+  <section class="products-section">
+    <h2>Quick Help Topics</h2>
+    <div class="products-row">
+      <div class="product-card">
+        <div class="product-img">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC3GQ8rs62LjntJQg3WuwgN270gOyPIc4lhaB0CC_XBc_cdFRCFqGBRATCmYPewDLHGH51gAHF1pnG25SKhZ_DOYdu-JEOR7EboHQVFzTuwAMjqJit2aaA2NnayKw2bfTaCJhK_e5IuNeUHptY5llAjN8fdKh_JUOZdLAhLGfJGIyGqMYaMUO0fcSg6lnsAZh7DUbL6dkvuXcDM6S2FC1BPSDXUUVGOPwEMxbmuLNJOn6x3" alt="Track Order" data-stitch-original-src="487d693c84c7094e===../../images/cs_orders.jpg">
+        </div>
+        <p class="product-name">Where is my package?</p>
+        <p class="product-price">Track Order</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDK___2Zxgu7YuEMuOy-4cjplDNoaSvHwdM461K22EX5a-CFs1HbS0rDfIPjqwcglmv3Z0KjIRKjzcHA_dUSAvLHKN61MqPNTXLGOsfsJkl-6z04YwMhyyn7DVwGZk8Utz-Y5v6PzSNPtJNY5bEWnyUYUwjBzmi802p34NT8RIA0O72-xWVOIHFuIKixUn_le6O6U4ETB0LO_jDN0aqkU8N8nnV0aa7eG8fQDP0JK7SEri7Z7c" alt="Cancel an order" data-stitch-original-src="f1603992b330e97d===../../images/cs_returns.jpg">
+        </div>
+        <p class="product-name">Cancel an order</p>
+        <p class="product-price">Order Help</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFt9iaD26h5qVEfmm6ZB7ImkVBkm3aLCe7tKg8neN4Jk2haWTRI_41DbpUDeWhKlccZK8ih-WOQDZm2l8OGq7LwHeIOnclq6eq3cJL4amTGVlnX1tZqGLiJOGANBW_baKjvecTL2imf8BYwLAaAvWbXDAuZY9-L8j-_7fBeIiHrBPrXy-cW8y_bqy2KMnXEc69AmUzoSFIDNl_LHvxS2KVw4FhJcb3Flm8WbLFTB1KZ1jS2hVizL3e" alt="Payment methods" data-stitch-original-src="885312b3effe4352===../../images/sell_payments.jpg">
+        </div>
+        <p class="product-name">Payment methods</p>
+        <p class="product-price">Billing</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBGsIjEDSoal15Eo8rFzbRw5WDSpQhQ8uzQXAxL606vidnCWu4bhfHeM1Pdl9WzOVDdNRvhL96rg9jrp3Wnef2v7vp-jAUbY3v-My5g__RqQSFVw3bkFp85TdcYHMK1nQPltqolQ8hEwUilE0vV3ekEahzooIeqwrCQXzm-363I9yt0s31gLd1HWrAYcRRyFROyiN6qQbKHUDNkoLATlPM8RG0Yl_5UPfuHpKIgBGhpIJ8MhA" alt="Prime membership" data-stitch-original-src="a2112a2a0ae43dae===../../images/cs_devices.jpg">
+        </div>
+        <p class="product-name">Prime membership</p>
+        <p class="product-price">Manage Plan</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBuCXF45x6APua19i-3KhKnA4Hid0VKgW9PSUgT9dFpFPADt5BY_GA78dpLZIhV2AA7Bya165h8zUKxqPrB9MnDC9qNMVISZ66qpfkczazaGFyLF13U1l-eqYHQyEY2olIFmWrV760eH9zm9Cvc8KA7X1bfVl4jArb3bvfS2qT2EU6-OqX-kNcwNOmziBoBnakb_BEwedOp1HbP94WM1KuzZppDOKbW0QKGohjn5iUzDrY" alt="Contact support" data-stitch-original-src="cdb5083f86b5f164===../../images/cs_chat.jpg">
+        </div>
+        <p class="product-name">Contact support</p>
+        <p class="product-price">Chat / Call</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- back to top bar -->
+  <div class="back-to-top">
+    <a href="#top">Back to top</a>
+  </div>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div class="footer-col">
+      <h3>Get to Know Us</h3>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Press Releases</a></li>
+        <li><a href="#">Amazon Science</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Connect with Us</h3>
+      <ul>
+        <li><a href="#">Facebook</a></li>
+        <li><a href="#">Twitter</a></li>
+        <li><a href="#">Instagram</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Make Money with Us</h3>
+      <ul>
+        <li><a href="sell.html">Sell on Amazon</a></li>
+        <li><a href="#">Become an Affiliate</a></li>
+        <li><a href="#">Advertise Your Products</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Let Us Help You</h3>
+      <ul>
+        <li><a href="#">Your Account</a></li>
+        <li><a href="#">Returns Centre</a></li>
+        <li><a href="#">100% Purchase Protection</a></li>
+        <li><a href="customer-service.html">Help</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- bottom copyright line -->
+  <div class="footer-bottom">
+    <p>© 1996-2026, Amazon.in Clone. Made for learning HTML and CSS.</p>
+  </div>
+
+
+
+</body></html>
